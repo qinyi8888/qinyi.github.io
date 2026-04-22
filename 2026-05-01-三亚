@@ -1,0 +1,1864 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2026 五一深圳到三亚 5 天 4 晚自驾攻略</title>
+    <style>
+      :root {
+        --bg: #f4f0e8;
+        --paper: rgba(255, 252, 247, 0.92);
+        --panel: #fffaf3;
+        --ink: #1f2933;
+        --muted: #5f6c76;
+        --line: rgba(89, 86, 75, 0.14);
+        --brand: #0d6e6e;
+        --brand-deep: #0b4f52;
+        --accent: #eb8f42;
+        --sun: #f7b267;
+        --sea: #5ca9ad;
+        --night: #123646;
+        --sand: #f1e1c9;
+        --shadow: 0 20px 50px rgba(34, 41, 47, 0.08);
+        --shadow-soft: 0 12px 28px rgba(34, 41, 47, 0.06);
+        --radius-xl: 28px;
+        --radius-lg: 20px;
+        --radius-md: 14px;
+        --content-width: 1240px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at 20% 0%, rgba(247, 178, 103, 0.16), transparent 28%),
+          radial-gradient(circle at top left, rgba(13, 110, 110, 0.18), transparent 35%),
+          radial-gradient(circle at top right, rgba(235, 143, 66, 0.18), transparent 30%),
+          linear-gradient(180deg, #f7f3eb 0%, #efe8dd 100%);
+        font-family: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        line-height: 1.65;
+        background-attachment: fixed;
+        -webkit-text-size-adjust: 100%;
+        overflow-x: hidden;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        opacity: 0.18;
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.4) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.32) 1px, transparent 1px);
+        background-size: 28px 28px;
+        mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.25), transparent 82%);
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .page-progress {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 30;
+        width: var(--scroll-progress, 0%);
+        height: 4px;
+        background: linear-gradient(90deg, var(--accent), var(--brand), #7dd3c7);
+        box-shadow: 0 0 16px rgba(13, 110, 110, 0.28);
+      }
+
+      .shell {
+        width: min(var(--content-width), calc(100% - 32px));
+        margin: 24px auto 56px;
+        max-width: 100%;
+      }
+
+      .hero {
+        position: relative;
+        overflow: hidden;
+        padding: 36px;
+        border: 1px solid rgba(255, 255, 255, 0.45);
+        border-radius: 36px;
+        background:
+          linear-gradient(135deg, rgba(8, 75, 77, 0.92), rgba(11, 48, 70, 0.88)),
+          linear-gradient(160deg, rgba(235, 143, 66, 0.16), transparent 55%);
+        color: #f9f7f2;
+        box-shadow: var(--shadow);
+      }
+
+      .hero::before,
+      .hero::after {
+        content: "";
+        position: absolute;
+        border-radius: 999px;
+        pointer-events: none;
+      }
+
+      .hero::before {
+        top: -80px;
+        right: -100px;
+        width: 260px;
+        height: 260px;
+        background: radial-gradient(circle, rgba(255, 200, 137, 0.34), transparent 65%);
+      }
+
+      .hero::after {
+        bottom: -100px;
+        left: -120px;
+        width: 340px;
+        height: 340px;
+        background: radial-gradient(circle, rgba(119, 255, 242, 0.12), transparent 68%);
+      }
+
+      .hero::marker {
+        content: "";
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 14px;
+        padding: 8px 14px;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.08);
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .hero h1 {
+        margin: 0;
+        max-width: 900px;
+        font-size: clamp(2rem, 4vw, 4.3rem);
+        line-height: 1.06;
+        letter-spacing: -0.03em;
+      }
+
+      .hero p {
+        max-width: 840px;
+        margin: 18px 0 0;
+        color: rgba(249, 247, 242, 0.86);
+        font-size: 1.02rem;
+      }
+
+      .hero-grid {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        grid-template-columns: 1.45fr 0.95fr;
+        gap: 24px;
+        align-items: end;
+      }
+
+      .hero-copy {
+        display: grid;
+        gap: 18px;
+        min-width: 0;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .hero-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 11px 16px;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.08);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 700;
+        transition: transform 0.2s ease, background-color 0.2s ease;
+      }
+
+      .hero-button:hover,
+      .hero-button:focus-visible {
+        background: rgba(255, 255, 255, 0.16);
+        transform: translateY(-1px);
+        outline: none;
+      }
+
+      .metric-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .metric {
+        padding: 18px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(12px);
+      }
+
+      .metric strong {
+        display: block;
+        font-size: 1.4rem;
+      }
+
+      .metric span {
+        display: block;
+        margin-top: 4px;
+        color: rgba(249, 247, 242, 0.78);
+        font-size: 0.92rem;
+      }
+
+      .route-passport {
+        display: grid;
+        gap: 14px;
+        padding: 18px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 24px;
+        background: rgba(255, 255, 255, 0.08);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(16px);
+        min-width: 0;
+      }
+
+      .route-passport h2 {
+        margin: 0;
+        font-size: 1rem;
+        letter-spacing: 0.04em;
+      }
+
+      .passport-route {
+        display: grid;
+        gap: 12px;
+      }
+
+      .passport-step {
+        display: grid;
+        grid-template-columns: 18px minmax(0, 1fr);
+        gap: 10px;
+        align-items: start;
+      }
+
+      .passport-dot {
+        position: relative;
+        width: 14px;
+        height: 14px;
+        margin-top: 4px;
+        border-radius: 999px;
+        background: radial-gradient(circle at 30% 30%, #fff, var(--sun));
+        box-shadow: 0 0 0 5px rgba(247, 178, 103, 0.15);
+      }
+
+      .passport-step:not(:last-child) .passport-dot::after {
+        content: "";
+        position: absolute;
+        top: 14px;
+        left: 50%;
+        width: 2px;
+        height: calc(100% + 14px);
+        transform: translateX(-50%);
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.45), transparent);
+      }
+
+      .passport-step strong {
+        display: block;
+        font-size: 0.95rem;
+      }
+
+      .passport-step span {
+        display: block;
+        color: rgba(249, 247, 242, 0.74);
+        font-size: 0.87rem;
+        overflow-wrap: anywhere;
+      }
+
+      .hero-footnote {
+        color: rgba(249, 247, 242, 0.7);
+        font-size: 0.88rem;
+      }
+
+      .dashboard {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr 0.95fr;
+        gap: 18px;
+        margin-top: 20px;
+      }
+
+      .dashboard-card {
+        padding: 22px;
+        border: 1px solid var(--line);
+        border-radius: 26px;
+        background: linear-gradient(180deg, rgba(255, 252, 247, 0.9), rgba(255, 248, 239, 0.9));
+        box-shadow: var(--shadow-soft);
+        min-width: 0;
+      }
+
+      .dashboard-card:nth-child(1) {
+        background:
+          radial-gradient(circle at top right, rgba(247, 178, 103, 0.22), transparent 38%),
+          linear-gradient(180deg, rgba(255, 248, 238, 0.98), rgba(255, 252, 247, 0.96));
+      }
+
+      .dashboard-card:nth-child(2) {
+        background:
+          radial-gradient(circle at top right, rgba(92, 169, 173, 0.2), transparent 40%),
+          linear-gradient(180deg, rgba(240, 251, 249, 0.98), rgba(255, 252, 247, 0.96));
+      }
+
+      .dashboard-card:nth-child(3) {
+        background:
+          radial-gradient(circle at top right, rgba(88, 125, 255, 0.14), transparent 38%),
+          linear-gradient(180deg, rgba(245, 247, 255, 0.98), rgba(255, 252, 247, 0.96));
+      }
+
+      .dashboard-card h2 {
+        margin: 0 0 12px;
+        font-size: 1.05rem;
+      }
+
+      .dashboard-card p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .route-bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .route-chip {
+        padding: 10px 12px;
+        border-radius: 999px;
+        background: linear-gradient(180deg, rgba(92, 169, 173, 0.14), rgba(92, 169, 173, 0.06));
+        border: 1px solid rgba(13, 110, 110, 0.12);
+        color: var(--brand-deep);
+        font-size: 0.88rem;
+        font-weight: 700;
+      }
+
+      .decision-list {
+        display: grid;
+        gap: 10px;
+      }
+
+      .decision-item {
+        display: grid;
+        grid-template-columns: 26px minmax(0, 1fr);
+        gap: 10px;
+        align-items: start;
+      }
+
+      .decision-index {
+        width: 26px;
+        height: 26px;
+        display: inline-grid;
+        place-items: center;
+        border-radius: 999px;
+        background: rgba(235, 143, 66, 0.14);
+        color: #8a4e17;
+        font-weight: 800;
+        font-size: 0.84rem;
+      }
+
+      .decision-item strong {
+        display: block;
+        font-size: 0.92rem;
+      }
+
+      .decision-item span {
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+
+      .layout {
+        display: grid;
+        grid-template-columns: 260px minmax(0, 1fr);
+        gap: 24px;
+        margin-top: 24px;
+      }
+
+      .side-nav {
+        position: sticky;
+        top: 18px;
+        align-self: start;
+        padding: 16px;
+        border: 1px solid var(--line);
+        border-radius: var(--radius-xl);
+        background: rgba(255, 250, 243, 0.78);
+        box-shadow: var(--shadow);
+        backdrop-filter: blur(16px);
+        min-width: 0;
+      }
+
+      .side-nav h2 {
+        margin: 0 0 12px;
+        font-size: 0.92rem;
+        color: var(--muted);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .side-nav a {
+        display: block;
+        margin: 6px 0;
+        padding: 10px 12px;
+        border-radius: 12px;
+        text-decoration: none;
+        color: var(--ink);
+        transition: background-color 0.2s ease, transform 0.2s ease;
+      }
+
+      .side-nav a:hover,
+      .side-nav a:focus-visible {
+        background: rgba(13, 110, 110, 0.08);
+        transform: translateX(2px);
+        outline: none;
+      }
+
+      .side-nav a.is-active {
+        background: linear-gradient(90deg, rgba(13, 110, 110, 0.12), rgba(13, 110, 110, 0.03));
+        color: var(--brand-deep);
+        font-weight: 800;
+      }
+
+      .content {
+        display: grid;
+        gap: 20px;
+        min-width: 0;
+      }
+
+      .section-card {
+        position: relative;
+        padding: 28px;
+        border: 1px solid var(--line);
+        border-radius: var(--radius-xl);
+        background:
+          linear-gradient(180deg, rgba(255, 253, 249, 0.95), rgba(255, 250, 242, 0.92)),
+          var(--paper);
+        box-shadow: var(--shadow);
+        backdrop-filter: blur(12px);
+        scroll-margin-top: 24px;
+        min-width: 0;
+      }
+
+      .section-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 18px;
+        right: 18px;
+        height: 4px;
+        border-radius: 999px;
+        background: linear-gradient(90deg, var(--sea), var(--sun), #7ac9c5);
+        opacity: 0.9;
+      }
+
+      .section-card:nth-of-type(2n)::before {
+        background: linear-gradient(90deg, #6ba9ff, var(--sea), #8dd3b8);
+      }
+
+      .section-card:nth-of-type(3n)::before {
+        background: linear-gradient(90deg, var(--sun), #ff7a7a, #f4c95d);
+      }
+
+      .section-title {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 18px;
+      }
+
+      .section-title h2 {
+        margin: 0;
+        font-size: clamp(1.4rem, 2.6vw, 2rem);
+      }
+
+      .section-title p {
+        margin: 6px 0 0;
+        color: var(--muted);
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: rgba(13, 110, 110, 0.08);
+        color: var(--brand-deep);
+        font-weight: 700;
+        font-size: 0.88rem;
+        white-space: nowrap;
+      }
+
+      .route-strip {
+        padding: 18px;
+        border-radius: var(--radius-lg);
+        background:
+          linear-gradient(180deg, rgba(13, 110, 110, 0.08), rgba(13, 110, 110, 0.03)),
+          #fffdf8;
+        border: 1px dashed rgba(13, 110, 110, 0.22);
+        font-family: Consolas, "SFMono-Regular", Menlo, monospace;
+        font-size: 0.95rem;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+      }
+
+      .summary-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px;
+        margin-top: 18px;
+      }
+
+      .summary-item {
+        padding: 16px;
+        border: 1px solid rgba(13, 110, 110, 0.12);
+        border-radius: 18px;
+        background: #fffcf8;
+      }
+
+      .summary-item strong {
+        display: block;
+        font-size: 1.15rem;
+      }
+
+      .summary-item span {
+        display: block;
+        margin-top: 4px;
+        color: var(--muted);
+        font-size: 0.93rem;
+      }
+
+      .day-grid {
+        display: grid;
+        gap: 18px;
+      }
+
+      .day-card {
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        background: #fffdf9;
+        box-shadow: var(--shadow-soft);
+        min-width: 0;
+      }
+
+      .day-head {
+        display: grid;
+        grid-template-columns: 1.25fr 1fr;
+        gap: 18px;
+        padding: 24px;
+        background:
+          linear-gradient(135deg, rgba(13, 110, 110, 0.12), rgba(235, 143, 66, 0.08)),
+          #fffaf4;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .day-card:nth-child(1) .day-head {
+        background:
+          linear-gradient(135deg, rgba(92, 169, 173, 0.2), rgba(247, 178, 103, 0.14)),
+          #fffaf4;
+      }
+
+      .day-card:nth-child(2) .day-head {
+        background:
+          linear-gradient(135deg, rgba(89, 145, 255, 0.14), rgba(92, 169, 173, 0.18)),
+          #fffaf4;
+      }
+
+      .day-card:nth-child(3) .day-head {
+        background:
+          linear-gradient(135deg, rgba(255, 196, 92, 0.16), rgba(92, 169, 173, 0.18)),
+          #fffaf4;
+      }
+
+      .day-card:nth-child(4) .day-head {
+        background:
+          linear-gradient(135deg, rgba(255, 135, 135, 0.14), rgba(255, 208, 113, 0.16)),
+          #fffaf4;
+      }
+
+      .day-card:nth-child(5) .day-head {
+        background:
+          linear-gradient(135deg, rgba(94, 114, 228, 0.16), rgba(92, 169, 173, 0.18)),
+          #fffaf4;
+      }
+
+      .day-index {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 10px;
+        color: var(--brand-deep);
+        font-size: 0.9rem;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      .day-index::before {
+        content: "";
+        width: 34px;
+        height: 2px;
+        background: linear-gradient(90deg, var(--accent), transparent);
+      }
+
+      .day-head h3 {
+        margin: 0;
+        font-size: 1.55rem;
+      }
+
+      .day-head p {
+        margin: 8px 0 0;
+        color: var(--muted);
+        overflow-wrap: anywhere;
+      }
+
+      .day-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-content: start;
+        justify-content: end;
+      }
+
+      .pill {
+        padding: 9px 12px;
+        border-radius: 999px;
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(255, 247, 235, 0.86));
+        border: 1px solid rgba(13, 110, 110, 0.12);
+        font-size: 0.88rem;
+        font-weight: 700;
+      }
+
+      .timeline {
+        display: grid;
+        gap: 14px;
+        padding: 22px 24px 24px;
+      }
+
+      .timeline-summary {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        padding: 0 24px 20px;
+      }
+
+      .timeline-stat {
+        padding: 14px 16px;
+        border: 1px solid rgba(13, 110, 110, 0.1);
+        border-radius: 16px;
+        background: linear-gradient(180deg, rgba(13, 110, 110, 0.05), rgba(255, 255, 255, 0.9));
+      }
+
+      .timeline-stat strong {
+        display: block;
+        font-size: 1rem;
+      }
+
+      .timeline-stat span {
+        display: block;
+        margin-top: 4px;
+        color: var(--muted);
+        font-size: 0.86rem;
+      }
+
+      .timeline-item {
+        display: grid;
+        grid-template-columns: 90px minmax(0, 1fr);
+        gap: 16px;
+        align-items: start;
+      }
+
+      .timeline-time {
+        position: relative;
+        padding-top: 6px;
+        color: var(--brand-deep);
+        font-weight: 800;
+      }
+
+      .timeline-time::after {
+        content: "";
+        position: absolute;
+        top: 16px;
+        right: -9px;
+        width: 10px;
+        height: 10px;
+        border-radius: 999px;
+        background: var(--accent);
+        box-shadow: 0 0 0 6px rgba(235, 143, 66, 0.16);
+      }
+
+      .timeline-body {
+        position: relative;
+        padding: 14px 16px;
+        border-left: 2px solid rgba(235, 143, 66, 0.24);
+        border-radius: 0 16px 16px 0;
+        background: rgba(255, 251, 245, 0.92);
+      }
+
+      .timeline-body strong {
+        display: block;
+        margin-bottom: 6px;
+      }
+
+      .timeline-body p {
+        margin: 0;
+        color: var(--muted);
+        overflow-wrap: anywhere;
+      }
+
+      .note-grid,
+      .plan-grid,
+      .compare-grid,
+      .warning-grid,
+      .priority-grid,
+      .check-grid {
+        display: grid;
+        gap: 14px;
+      }
+
+      .note-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin-top: 18px;
+      }
+
+      .note-box,
+      .plan-box,
+      .warning-box,
+      .priority-card,
+      .check-item {
+        padding: 18px;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        background: #fffdf9;
+      }
+
+      .note-box h3,
+      .plan-box h3,
+      .warning-box h3,
+      .priority-card h3 {
+        margin: 0 0 8px;
+        font-size: 1rem;
+      }
+
+      .note-box p,
+      .plan-box p,
+      .warning-box p,
+      .priority-card p,
+      .check-item p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .table-wrap {
+        overflow-x: auto;
+        border-radius: 18px;
+        border: 1px solid var(--line);
+        background: #fffdf9;
+        -webkit-overflow-scrolling: touch;
+        max-width: 100%;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 720px;
+      }
+
+      th,
+      td {
+        padding: 14px 16px;
+        border-bottom: 1px solid var(--line);
+        vertical-align: top;
+        text-align: left;
+      }
+
+      th {
+        background: rgba(13, 110, 110, 0.08);
+        color: var(--brand-deep);
+        font-size: 0.92rem;
+      }
+
+      tr:last-child td {
+        border-bottom: 0;
+      }
+
+      .priority-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .priority-rank {
+        display: inline-flex;
+        margin-bottom: 10px;
+        padding: 7px 11px;
+        border-radius: 999px;
+        background: rgba(235, 143, 66, 0.12);
+        color: #8a4e17;
+        font-weight: 700;
+        font-size: 0.86rem;
+      }
+
+      .compare-grid,
+      .warning-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .budget-total {
+        margin-top: 18px;
+        padding: 18px;
+        border-radius: 18px;
+        background:
+          linear-gradient(135deg, rgba(13, 110, 110, 0.12), rgba(235, 143, 66, 0.12)),
+          #fff7ef;
+        font-size: 1rem;
+      }
+
+      .budget-total strong {
+        font-size: 1.4rem;
+        color: var(--brand-deep);
+      }
+
+      .check-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .check-item {
+        display: flex;
+        gap: 12px;
+        align-items: start;
+        min-width: 0;
+      }
+
+      .check-mark {
+        flex: 0 0 28px;
+        width: 28px;
+        height: 28px;
+        display: inline-grid;
+        place-items: center;
+        border-radius: 999px;
+        background: rgba(13, 110, 110, 0.12);
+        color: var(--brand-deep);
+        font-weight: 900;
+      }
+
+      .footer {
+        padding: 22px 24px;
+        border-radius: 24px;
+        background: rgba(23, 36, 40, 0.92);
+        color: rgba(255, 250, 245, 0.86);
+        text-align: center;
+      }
+
+      .footer strong {
+        color: #fff;
+      }
+
+      @media (max-width: 1080px) {
+        .hero-grid,
+        .dashboard,
+        .layout,
+        .day-head,
+        .compare-grid,
+        .warning-grid,
+        .priority-grid,
+        .check-grid,
+        .note-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .side-nav {
+          position: static;
+          overflow-x: hidden;
+          white-space: nowrap;
+        }
+
+        .side-nav nav {
+          display: flex;
+          gap: 8px;
+          overflow-x: auto;
+          width: 100%;
+          -webkit-overflow-scrolling: touch;
+        }
+
+        .side-nav a {
+          margin: 0;
+          flex: 0 0 auto;
+          white-space: nowrap;
+          background: rgba(13, 110, 110, 0.04);
+        }
+
+        .summary-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .day-tags {
+          justify-content: start;
+        }
+
+        .timeline-summary {
+          grid-template-columns: 1fr;
+          padding-top: 20px;
+        }
+      }
+
+      @media (max-width: 720px) {
+        body {
+          background-attachment: scroll;
+        }
+
+        .shell {
+          width: min(100% - 20px, var(--content-width));
+          margin-top: 10px;
+        }
+
+        .hero,
+        .section-card {
+          padding: 22px;
+          border-radius: 24px;
+        }
+
+        .hero-actions {
+          flex-direction: column;
+          align-items: stretch;
+        }
+
+        .hero-grid,
+        .layout {
+          display: block;
+        }
+
+        .route-passport {
+          margin-top: 18px;
+        }
+
+        .dashboard-card + .dashboard-card,
+        .section-card + .section-card {
+          margin-top: 14px;
+        }
+
+        .metric-grid,
+        .summary-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .timeline-item {
+          grid-template-columns: 1fr;
+          gap: 8px;
+        }
+
+        .table-wrap {
+          margin-inline: -4px;
+          border-radius: 16px;
+        }
+
+        .timeline-time {
+          padding-top: 0;
+        }
+
+        .timeline-time::after {
+          display: none;
+        }
+
+        .timeline-body {
+          border-left: 0;
+          border-top: 2px solid rgba(235, 143, 66, 0.24);
+          border-radius: 0 0 16px 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-progress" aria-hidden="true"></div>
+    <div class="shell">
+      <header class="hero">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">2026 May Day Road Trip Handbook</div>
+            <h1>深圳 → 三亚 5 天 4 晚自驾攻略</h1>
+            <p>
+              一份围绕五一假期、自驾效率、轮渡预约和海南东线体验设计的完整行程页。去程走粤西海岸线直达徐闻，返程以高效回深为主，同时保留珠海、中山顺路延展空间。
+            </p>
+            <div class="hero-actions">
+              <a class="hero-button" href="#daily">查看每日行程</a>
+              <a class="hero-button" href="#ferry">查看轮渡步骤</a>
+              <a class="hero-button" href="#budget">先看总预算</a>
+            </div>
+            <div class="hero-footnote">适合转发给同行人统一对齐节奏，也适合在手机上边走边看。</div>
+          </div>
+          <div class="route-passport">
+            <h2>Route Passport</h2>
+            <div class="metric-grid">
+              <div class="metric">
+                <strong>2200-2400km</strong>
+                <span>往返总里程，含琼州海峡轮渡</span>
+              </div>
+              <div class="metric">
+                <strong>5天4晚</strong>
+                <span>海陵岛 1 晚，海口 1 晚，三亚 2 晚</span>
+              </div>
+              <div class="metric">
+                <strong>约 4300 元</strong>
+                <span>2 人经济型测算，建议预留 6500 元</span>
+              </div>
+              <div class="metric">
+                <strong>西线去 东线返</strong>
+                <span>不走回头路，兼顾效率与观景体验</span>
+              </div>
+            </div>
+            <div class="passport-route">
+              <div class="passport-step">
+                <span class="passport-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>深圳出发，先走粤西海岸线</strong>
+                  <span>江门、开平、阳江、茂名、湛江、徐闻逐段推进</span>
+                </div>
+              </div>
+              <div class="passport-step">
+                <span class="passport-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>跨海到海口，沿海南东线南下</strong>
+                  <span>文昌、博鳌、万宁、日月湾串成观景主轴</span>
+                </div>
+              </div>
+              <div class="passport-step">
+                <span class="passport-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>三亚深度游后高效返深</strong>
+                  <span>返程以轮渡窗口和免费时段为第一优先级</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="dashboard" aria-label="攻略摘要总览">
+        <div class="dashboard-card">
+          <h2>路线关键词</h2>
+          <div class="route-bar">
+            <span class="route-chip">海陵岛日落</span>
+            <span class="route-chip">徐闻港轮渡</span>
+            <span class="route-chip">海口骑楼老街</span>
+            <span class="route-chip">文昌铜鼓岭</span>
+            <span class="route-chip">日月湾沿海公路</span>
+            <span class="route-chip">三亚西岛</span>
+          </div>
+        </div>
+        <div class="dashboard-card">
+          <h2>三条核心判断</h2>
+          <div class="decision-list">
+            <div class="decision-item">
+              <span class="decision-index">01</span>
+              <div>
+                <strong>去程别贪多</strong>
+                <span>D1 看海陵岛就够，保持节奏比多塞景点更重要。</span>
+              </div>
+            </div>
+            <div class="decision-item">
+              <span class="decision-index">02</span>
+              <div>
+                <strong>轮渡是关键变量</strong>
+                <span>五一期间提前预约和提前到港，价值远高于一切微调。</span>
+              </div>
+            </div>
+            <div class="decision-item">
+              <span class="decision-index">03</span>
+              <div>
+                <strong>三亚玩法要克制</strong>
+                <span>免费海滩 + 一个高性价比付费点，体验会比打卡式赶景点更好。</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="dashboard-card">
+          <h2>适合谁</h2>
+          <p>
+            适合 2 人出行、偏自由节奏、自驾经验中等以上的人群。页面版结构更适合边走边看，也适合打印前先做内容确认。
+          </p>
+        </div>
+      </section>
+
+      <div class="layout">
+        <aside class="side-nav">
+          <h2>快速导航</h2>
+          <nav>
+            <a href="#overview">整体路线</a>
+            <a href="#daily">每日行程</a>
+            <a href="#ferry">轮渡预约</a>
+            <a href="#sanya">三亚优先级</a>
+            <a href="#return">返程建议</a>
+            <a href="#emergency">应急备案</a>
+            <a href="#budget">费用总表</a>
+            <a href="#checklist">出发清单</a>
+          </nav>
+        </aside>
+
+        <main class="content">
+          <section id="overview" class="section-card">
+            <div class="section-title">
+              <div>
+                <h2>整体路线图</h2>
+                <p>基于你给定的西线去程约束做优化，返程尽量避免完全重复。</p>
+              </div>
+              <span class="badge">西线优化版</span>
+            </div>
+
+            <div class="route-strip">
+【去程路线：粤西海岸线直达】
+深圳 → 东莞/虎门大桥 → 江门 → 开平碉楼 → 阳江 → 海陵岛 →
+茂名 → 湛江 → 徐闻港 → 轮渡 → 海口 →
+文昌 → 博鳌 → 万宁日月湾 → 三亚
+
+【返程路线：高效回深主线】
+三亚 → 海口 → 轮渡 → 徐闻港 → 茂名 → 阳江 → 江门 → 中山/珠海 → 深圳
+
+【备选返程：顺路加玩珠海】
+三亚 → 海口 → 徐闻 → 湛江 → 茂名 → 阳江 → 江门 → 珠海情侣路 → 深圳
+            </div>
+
+            <div class="summary-grid">
+              <div class="summary-item">
+                <strong>去程约 580km</strong>
+                <span>从深圳到徐闻港，适合 D1 + D2 分段完成</span>
+              </div>
+              <div class="summary-item">
+                <strong>轮渡约 60 分钟</strong>
+                <span>五一建议提前 7 天预约，提前 3-4 小时到港</span>
+              </div>
+              <div class="summary-item">
+                <strong>海南东线更轻松</strong>
+                <span>文昌、博鳌、日月湾一路向南，观景质量更高</span>
+              </div>
+              <div class="summary-item">
+                <strong>返程建议早发</strong>
+                <span>5 月 5 日 05:30 前出发，确保免费时段内回深</span>
+              </div>
+            </div>
+          </section>
+
+          <section id="daily" class="section-card">
+            <div class="section-title">
+              <div>
+                <h2>每日行程表</h2>
+                <p>按“驾驶节奏 + 核心玩法 + 费用重点”重新拆成可读性更强的日卡片。</p>
+              </div>
+              <span class="badge">5 天 4 晚</span>
+            </div>
+
+            <div class="day-grid">
+              <article class="day-card">
+                <div class="day-head">
+                  <div>
+                    <div class="day-index">Day 1 / 海岸线热身</div>
+                    <h3>D1｜5 月 1 日 深圳 → 阳江 / 海陵岛</h3>
+                    <p>主题：粤西海岸线初探，轻松开局。行驶约 280km，驾驶约 3.5 小时。</p>
+                  </div>
+                  <div class="day-tags">
+                    <span class="pill">05:00 出发</span>
+                    <span class="pill">海陵岛过夜</span>
+                    <span class="pill">D1 小计约 650 元</span>
+                  </div>
+                </div>
+                <div class="timeline-summary">
+                  <div class="timeline-stat">
+                    <strong>核心体验</strong>
+                    <span>开平碉楼 + 海陵岛十里银滩 + 马尾岛日落</span>
+                  </div>
+                  <div class="timeline-stat">
+                    <strong>驾驶强度</strong>
+                    <span>轻松起步，适合五一首日控制疲劳</span>
+                  </div>
+                  <div class="timeline-stat">
+                    <strong>当日建议</strong>
+                    <span>别压太满，把体力留给 D2 轮渡关键日</span>
+                  </div>
+                </div>
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <div class="timeline-time">04:30</div>
+                    <div class="timeline-body">
+                      <strong>起床准备</strong>
+                      <p>五一出城高峰 07:00 开始，建议 05:00 准时离深。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">05:00-07:30</div>
+                    <div class="timeline-body">
+                      <strong>深圳出发，经广深高速、沈海高速前往江门</strong>
+                      <p>车上备干粮。虎门大桥堵时可切南沙大桥。高速费约 60 元。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">07:30-09:00</div>
+                    <div class="timeline-body">
+                      <strong>开平碉楼文化旅游区</strong>
+                      <p>世界文化遗产，外观免费，立园入内约 100 元/人。早餐建议开平肠粉或牛腩粉，人均 15 元。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">11:00-14:00</div>
+                    <div class="timeline-body">
+                      <strong>阳江市区午餐 + 前往海陵岛</strong>
+                      <p>午餐推荐猪肠碌、鹅乸饭，两人约 120 元。随后进岛入住或先直奔海边。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">14:00-19:30</div>
+                    <div class="timeline-body">
+                      <strong>海陵岛深度游</strong>
+                      <p>十里银滩免费，大角湾约 40 元，南海一号博物馆约 80 元可选，18:30 前赶去马尾岛看日落。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">19:30 以后</div>
+                    <div class="timeline-body">
+                      <strong>海鲜晚餐 + 渔港夜市</strong>
+                      <p>闸坡海鲜人均约 80 元，夜宵糖水或烧烤约 40 元。住宿推荐闸坡镇或保利银滩，150-250 元/晚。</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="day-card">
+                <div class="day-head">
+                  <div>
+                    <div class="day-index">Day 2 / 跨海日</div>
+                    <h3>D2｜5 月 2 日 海陵岛 → 徐闻港 → 海口</h3>
+                    <p>主题：穿越雷州半岛，跨越琼州海峡。行驶约 480km + 轮渡，驾驶约 6 小时。</p>
+                  </div>
+                  <div class="day-tags">
+                    <span class="pill">06:00 早出发</span>
+                    <span class="pill">轮渡关键日</span>
+                    <span class="pill">D2 小计约 1100 元</span>
+                  </div>
+                </div>
+                <div class="timeline-summary">
+                  <div class="timeline-stat">
+                    <strong>核心体验</strong>
+                    <span>赤坎老街 + 徐闻港轮渡 + 海口骑楼老街夜景</span>
+                  </div>
+                  <div class="timeline-stat">
+                    <strong>驾驶强度</strong>
+                    <span>全天最关键，需要按班次倒推时间</span>
+                  </div>
+                  <div class="timeline-stat">
+                    <strong>当日建议</strong>
+                    <span>候船时间宁可多，不要少，错过班次代价很高</span>
+                  </div>
+                </div>
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <div class="timeline-time">06:00-08:30</div>
+                    <div class="timeline-body">
+                      <strong>海陵岛出发前往茂名</strong>
+                      <p>早餐安排水东鸭粥，两人约 50 元。若时间充裕，可短暂停中国第一滩拍照。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">09:30-13:00</div>
+                    <div class="timeline-body">
+                      <strong>茂名 → 湛江，午餐顺带赤坎老街</strong>
+                      <p>午餐推荐白切鸡 + 炭烧生蚝，两人约 120 元。赤坎老街免费，适合压缩在 1 小时内浏览。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">13:00-16:30</div>
+                    <div class="timeline-body">
+                      <strong>湛江前往徐闻港并排队候船</strong>
+                      <p>五一一定提前 3-4 小时到港，建议车上备水、零食和充电设备。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">16:30-17:30</div>
+                    <div class="timeline-body">
+                      <strong>轮渡过海</strong>
+                      <p>徐闻港到海口新海港，航程约 60 分钟。小车 + 2 人约 498 元。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">18:00-20:30</div>
+                    <div class="timeline-body">
+                      <strong>海口入住，逛骑楼老街</strong>
+                      <p>晚餐可选海南粉、清补凉，两人约 50 元；夜宵老爸茶约 40 元。海口住宿建议 180-220 元/晚。</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="day-card">
+                <div class="day-head">
+                  <div>
+                    <div class="day-index">Day 3 / 海南东线</div>
+                    <h3>D3｜5 月 3 日 海口 → 文昌 → 博鳌 → 万宁 → 三亚</h3>
+                    <p>主题：海南东线最美海岸线。行驶约 280km，驾驶约 3.5 小时。</p>
+                  </div>
+                  <div class="day-tags">
+                    <span class="pill">海岛观景日</span>
+                    <span class="pill">三亚入住首晚</span>
+                    <span class="pill">D3 小计约 850 元</span>
+                  </div>
+                </div>
+                <div class="timeline-summary">
+                  <div class="timeline-stat">
+                    <strong>核心体验</strong>
+                    <span>文昌、博鳌、潭门、日月湾一路向南</span>
+                  </div>
+                  <div class="timeline-stat">
+                    <strong>驾驶强度</strong>
+                    <span>中等偏轻，属于整趟行程里最舒服的一天</span>
+                  </div>
+                  <div class="timeline-stat">
+                    <strong>当日建议</strong>
+                    <span>博鳌别贪景区深度，把日月湾留够拍照和停留时间</span>
+                  </div>
+                </div>
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <div class="timeline-time">07:00-09:00</div>
+                    <div class="timeline-body">
+                      <strong>海口早餐后前往文昌</strong>
+                      <p>早餐建议老爸茶，两人约 60 元。文昌可选铜鼓岭俯瞰月亮湾，或航天发射场外观打卡。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">10:30-14:00</div>
+                    <div class="timeline-body">
+                      <strong>博鳌会址外观 + 玉带滩，潭门镇午餐</strong>
+                      <p>预算有限可只在会址外围走走。潭门海鲜建议两人 160 元左右，兼顾体验和价格。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">15:00-17:00</div>
+                    <div class="timeline-body">
+                      <strong>万宁日月湾</strong>
+                      <p>可免费沙滩拍照和走沿海公路，也可选冲浪体验约 150 元/人。海边咖啡约 60 元。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">17:00-20:30</div>
+                    <div class="timeline-body">
+                      <strong>前往三亚，椰梦长廊夜景散步</strong>
+                      <p>晚餐推荐椰子鸡，两人约 140 元。住宿建议三亚湾公寓，200-280 元/晚，过马路就是海边。</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="day-card">
+                <div class="day-head">
+                  <div>
+                    <div class="day-index">Day 4 / 三亚精华</div>
+                    <h3>D4｜5 月 4 日 三亚深度游</h3>
+                    <p>主题：三亚精华组合日。本地游玩，驾驶时间控制在 1 小时以内。</p>
+                  </div>
+                  <div class="day-tags">
+                    <span class="pill">精华玩法日</span>
+                    <span class="pill">推荐西岛</span>
+                    <span class="pill">D4 小计约 950 元</span>
+                  </div>
+                </div>
+                <div class="timeline-summary">
+                  <div class="timeline-stat">
+                    <strong>核心体验</strong>
+                    <span>亚龙湾免费海滩 + 西岛 + 椰梦长廊日落</span>
+                  </div>
+                  <div class="timeline-stat">
+                    <strong>驾驶强度</strong>
+                    <span>很轻，适合把时间让给海边和吃饭</span>
+                  </div>
+                  <div class="timeline-stat">
+                    <strong>当日建议</strong>
+                    <span>别同时塞太多景区，三亚最好玩的其实是留白感</span>
+                  </div>
+                </div>
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <div class="timeline-time">07:30-12:00</div>
+                    <div class="timeline-body">
+                      <strong>亚龙湾公共沙滩</strong>
+                      <p>免费，是高性价比必去点。若想加景区，可选亚龙湾热带天堂森林公园，门票加电瓶车约 145 元/人。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">12:00-13:30</div>
+                    <div class="timeline-body">
+                      <strong>亚龙湾午餐</strong>
+                      <p>百花谷简餐，两人约 100 元。建议别在景区停太久，下午把时间留给西岛。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">14:00-17:30</div>
+                    <div class="timeline-body">
+                      <strong>西岛</strong>
+                      <p>强烈推荐。门票含船票 98 元/人，玻璃海、渔村、海上书屋都有，通常比蜈支洲岛更轻松、更有生活感。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">18:00-21:30</div>
+                    <div class="timeline-body">
+                      <strong>椰梦长廊日落 + 第一市场海鲜 + 亿恒夜市</strong>
+                      <p>日落免费。第一市场海鲜自购 + 加工约 200 元，夜市再预留约 60 元即可。</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="day-card">
+                <div class="day-head">
+                  <div>
+                    <div class="day-index">Day 5 / 返深窗口</div>
+                    <h3>D5｜5 月 5 日 三亚 → 海口 → 徐闻 → 深圳</h3>
+                    <p>主题：返程赶路但保持节奏。行驶约 900km，驾驶约 9 小时。</p>
+                  </div>
+                  <div class="day-tags">
+                    <span class="pill">05:00 起床</span>
+                    <span class="pill">必须抢早班轮渡</span>
+                    <span class="pill">D5 小计约 950 元</span>
+                  </div>
+                </div>
+                <div class="timeline-summary">
+                  <div class="timeline-stat">
+                    <strong>核心目标</strong>
+                    <span>抢在免费时段内回深，避免尾声拥堵叠加</span>
+                  </div>
+                  <div class="timeline-stat">
+                    <strong>驾驶强度</strong>
+                    <span>整趟最累的一天，适合双人轮换驾驶</span>
+                  </div>
+                  <div class="timeline-stat">
+                    <strong>当日建议</strong>
+                    <span>把吃饭和休息都服务区化，不在中段额外绕路</span>
+                  </div>
+                </div>
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <div class="timeline-time">05:00-08:30</div>
+                    <div class="timeline-body">
+                      <strong>三亚退房，直奔海口新海港</strong>
+                      <p>返程高峰下午更明显，务必清晨出发。建议把早餐换成车上备粮，提高容错率。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">08:30-10:30</div>
+                    <div class="timeline-body">
+                      <strong>候船 + 轮渡返回徐闻</strong>
+                      <p>推荐预约 09:00-10:00 班次。费用仍按小车 + 2 人约 498 元计算。</p>
+                    </div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-time">11:30-20:30</div>
+                    <div class="timeline-body">
+                      <strong>徐闻 → 湛江 → 茂名 → 阳江 → 江门 → 深圳</strong>
+                      <p>午餐放在徐闻或湛江服务区，两人约 60 元。若体力允许可一口气回深；若想轻松些，也可在阳江或江门住一晚错峰。</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section id="ferry" class="section-card">
+            <div class="section-title">
+              <div>
+                <h2>轮渡预约操作指南</h2>
+                <p>五一期间这部分是核心风险点，建议把二维码截图、身份证和车牌信息提前统一整理。</p>
+              </div>
+              <span class="badge">提前 7 天</span>
+            </div>
+
+            <div class="plan-grid">
+              <div class="plan-box">
+                <h3>预约渠道</h3>
+                <p>微信搜索“琼州海峡轮渡管家”小程序，或下载同名 APP。</p>
+              </div>
+              <div class="plan-box">
+                <h3>推荐班次</h3>
+                <p>去程建议 5 月 2 日 16:00-17:00；返程建议 5 月 5 日 09:00-10:00。</p>
+              </div>
+              <div class="plan-box">
+                <h3>填写信息</h3>
+                <p>车牌、车辆类型、司机身份证信息、乘客身份证信息都要准备好。</p>
+              </div>
+            </div>
+
+            <div class="table-wrap" style="margin-top: 18px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>步骤</th>
+                    <th>操作内容</th>
+                    <th>说明</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Step 1</td>
+                    <td>进入小程序，点击“航班查询 / 预约购票”</td>
+                    <td>五一放票后很快售罄，建议定闹钟抢票。</td>
+                  </tr>
+                  <tr>
+                    <td>Step 2</td>
+                    <td>选择航线</td>
+                    <td>去程徐闻港 → 新海港，返程新海港 → 徐闻港。</td>
+                  </tr>
+                  <tr>
+                    <td>Step 3</td>
+                    <td>选择日期和班次</td>
+                    <td>去程按你 14:30 到港的节奏选 16:00-17:00 更稳妥。</td>
+                  </tr>
+                  <tr>
+                    <td>Step 4</td>
+                    <td>填写司机、车辆和乘客信息</td>
+                    <td>新能源车限载更严格，越早预约越安全。</td>
+                  </tr>
+                  <tr>
+                    <td>Step 5</td>
+                    <td>支付</td>
+                    <td>小车 + 司机 415 元，额外乘客 41.5 元/人，2 人约 498 元/单程。</td>
+                  </tr>
+                  <tr>
+                    <td>Step 6</td>
+                    <td>保存二维码</td>
+                    <td>建议小程序截图、相册收藏、再发一份到微信文件传输助手。</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="note-grid">
+              <div class="note-box">
+                <h3>到港时间</h3>
+                <p>提前 3-4 小时到港，不要卡点。五一安检和上船流程都比平时慢。</p>
+              </div>
+              <div class="note-box">
+                <h3>随车人员规则</h3>
+                <p>通常车上只能留 1 名司机，其他乘客需走旅客通道单独登船。</p>
+              </div>
+              <div class="note-box">
+                <h3>停航改签</h3>
+                <p>天气原因停航会有免费改签或退票，实时关注小程序通知。</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="sanya" class="section-card">
+            <div class="section-title">
+              <div>
+                <h2>三亚景点优先级推荐</h2>
+                <p>按照“预算有限但体验不打折”的角度，先保免费优质海滩，再选一个付费核心点。</p>
+              </div>
+              <span class="badge">经济型版</span>
+            </div>
+
+            <div class="priority-grid">
+              <div class="priority-card">
+                <span class="priority-rank">🥇 必去</span>
+                <h3>椰梦长廊</h3>
+                <p>免费，适合日落和夜景散步。几乎是所有三亚行程里最稳的高回报项目。</p>
+              </div>
+              <div class="priority-card">
+                <span class="priority-rank">🥇 必去</span>
+                <h3>亚龙湾公共沙滩</h3>
+                <p>免费，海水和沙质都在线，是“天下第一湾”的最低成本打开方式。</p>
+              </div>
+              <div class="priority-card">
+                <span class="priority-rank">🥈 强推</span>
+                <h3>西岛</h3>
+                <p>98 元含船票。相比蜈支洲更松弛、更有渔村生活感，是预算玩家最优解。</p>
+              </div>
+              <div class="priority-card">
+                <span class="priority-rank">🥉 推荐</span>
+                <h3>亚龙湾热带天堂森林公园</h3>
+                <p>145 元。适合喜欢热带雨林、俯瞰海湾、打卡影视取景地的人。</p>
+              </div>
+              <div class="priority-card">
+                <span class="priority-rank">⭕ 可选</span>
+                <h3>蜈支洲岛 / 南山文化旅游区</h3>
+                <p>前者适合水上项目爱好者，后者适合带长辈或祈福目的。都不是经济型首选。</p>
+              </div>
+              <div class="priority-card">
+                <span class="priority-rank">❌ 可跳过</span>
+                <h3>天涯海角 / 大小洞天</h3>
+                <p>有时间再补，不建议为了打卡牺牲海边体验时长。</p>
+              </div>
+            </div>
+
+            <div class="budget-total">
+              经济型最优组合建议：<strong>椰梦长廊 + 亚龙湾 + 西岛</strong>，人均只需约 <strong>98 元</strong> 就能覆盖三亚最值得的基础体验。
+            </div>
+          </section>
+
+          <section id="return" class="section-card">
+            <div class="section-title">
+              <div>
+                <h2>返程优化建议</h2>
+                <p>返程不必刻意绕很远做所谓“东线深度游”，五一尾声更优先保障轮渡与返深效率。</p>
+              </div>
+              <span class="badge">推荐方案 A</span>
+            </div>
+
+            <div class="compare-grid">
+              <div class="warning-box">
+                <h3>方案 A｜直接回深圳</h3>
+                <p>最推荐。D5 清晨离开三亚，轮渡后一路经湛江、茂名、阳江、江门、深圳，预计 20:30 左右到家，能稳稳踩在免费时间内。</p>
+              </div>
+              <div class="warning-box">
+                <h3>方案 B｜阳江 / 江门住一晚</h3>
+                <p>适合不想一天跑满的情况。多花 150 元左右住宿费，5 月 6 日再错峰回深圳，体力压力最小。</p>
+              </div>
+              <div class="warning-box">
+                <h3>方案 C｜经珠海情侣路顺路加玩</h3>
+                <p>适合返程状态还不错的人。可顺带看看日月贝外观，但整体会比直回深圳多耗约 1 小时。</p>
+              </div>
+              <div class="warning-box">
+                <h3>路线判断</h3>
+                <p>去程亮点在海陵岛和跨海，返程重点则是尽早离港、避开晚高峰、别把轮渡窗口压得太死。</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="emergency" class="section-card">
+            <div class="section-title">
+              <div>
+                <h2>应急备案</h2>
+                <p>这部分不是“万一再看”，而是五一自驾长途必须先心里有数的操作清单。</p>
+              </div>
+              <span class="badge">四类预案</span>
+            </div>
+
+            <div class="warning-grid">
+              <div class="warning-box">
+                <h3>预案 A｜天气恶劣</h3>
+                <p>出发前若有台风或暴雨预警，优先考虑调整行程。途中暴雨则进服务区休整。轮渡因天气停航，关注“琼州海峡轮渡管家”改签通知。</p>
+              </div>
+              <div class="warning-box">
+                <h3>预案 B｜高速严重拥堵</h3>
+                <p>深圳出城可改广深沿江高速；江门到阳江可试西部沿海高速；湛江到徐闻基本只有提早出发才是正解。</p>
+              </div>
+              <div class="warning-box">
+                <h3>预案 C｜轮渡延误或取消</h3>
+                <p>班次延误通常会自动顺延。新能源车若限载满额，可查海安新港或北港等替代方案，必要时考虑徐闻停车后人船过海再租车。</p>
+              </div>
+              <div class="warning-box">
+                <h3>预案 D｜车辆故障或事故</h3>
+                <p>高速救援电话 12122。轻微事故先拍照再移车。若车辆短时间无法修复，可评估托运或改乘飞机 / 高铁完成后半程。</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="budget" class="section-card">
+            <div class="section-title">
+              <div>
+                <h2>全程费用总表</h2>
+                <p>以下是 2 人经济型测算。实际五一房价、海鲜消费和临时停车会把波动拉大，建议留足余量。</p>
+              </div>
+              <span class="badge">2 人预算</span>
+            </div>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>项目</th>
+                    <th>D1</th>
+                    <th>D2</th>
+                    <th>D3</th>
+                    <th>D4</th>
+                    <th>D5</th>
+                    <th>合计</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>油费</td>
+                    <td>150</td>
+                    <td>250</td>
+                    <td>100</td>
+                    <td>20</td>
+                    <td>220</td>
+                    <td>740 元</td>
+                  </tr>
+                  <tr>
+                    <td>过路费</td>
+                    <td>95</td>
+                    <td>135</td>
+                    <td>75</td>
+                    <td>0</td>
+                    <td>290</td>
+                    <td>595 元</td>
+                  </tr>
+                  <tr>
+                    <td>轮渡</td>
+                    <td>0</td>
+                    <td>498</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>498</td>
+                    <td>996 元</td>
+                  </tr>
+                  <tr>
+                    <td>住宿</td>
+                    <td>200</td>
+                    <td>200</td>
+                    <td>240</td>
+                    <td>250</td>
+                    <td>0</td>
+                    <td>890 元</td>
+                  </tr>
+                  <tr>
+                    <td>餐饮</td>
+                    <td>140</td>
+                    <td>130</td>
+                    <td>180</td>
+                    <td>190</td>
+                    <td>120</td>
+                    <td>760 元</td>
+                  </tr>
+                  <tr>
+                    <td>景点</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>196</td>
+                    <td>0</td>
+                    <td>196 元</td>
+                  </tr>
+                  <tr>
+                    <td>停车 / 杂费</td>
+                    <td>20</td>
+                    <td>20</td>
+                    <td>20</td>
+                    <td>20</td>
+                    <td>20</td>
+                    <td>100 元</td>
+                  </tr>
+                  <tr>
+                    <td><strong>单日合计</strong></td>
+                    <td><strong>605</strong></td>
+                    <td><strong>1233</strong></td>
+                    <td><strong>615</strong></td>
+                    <td><strong>696</strong></td>
+                    <td><strong>1148</strong></td>
+                    <td>—</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="budget-total">
+              这份攻略测算总预算约 <strong>4300 元</strong>。如果考虑五一涨价、海鲜加餐、临时停车、轮渡波动和应急支出，建议实际准备 <strong>6500 元</strong> 更稳。
+            </div>
+          </section>
+
+          <section id="checklist" class="section-card">
+            <div class="section-title">
+              <div>
+                <h2>出发前最终检查清单</h2>
+                <p>把需要准备的东西拆成最小动作，出发前一晚对照打一遍勾，能明显降低路上犯错概率。</p>
+              </div>
+              <span class="badge">出发前核对</span>
+            </div>
+
+            <div class="check-grid">
+              <div class="check-item">
+                <span class="check-mark">✓</span>
+                <div>
+                  <strong>轮渡预约完成</strong>
+                  <p>二维码截图保存，小程序收藏，至少保留两份备份。</p>
+                </div>
+              </div>
+              <div class="check-item">
+                <span class="check-mark">✓</span>
+                <div>
+                  <strong>车辆基础检查</strong>
+                  <p>轮胎、刹车、机油、冷却液、备胎和胎压都要看一遍。</p>
+                </div>
+              </div>
+              <div class="check-item">
+                <span class="check-mark">✓</span>
+                <div>
+                  <strong>证件齐全</strong>
+                  <p>身份证、驾驶证、行驶证、保险信息必须带齐。</p>
+                </div>
+              </div>
+              <div class="check-item">
+                <span class="check-mark">✓</span>
+                <div>
+                  <strong>防晒物资</strong>
+                  <p>SPF50+、墨镜、遮阳帽、防晒衣，海南紫外线不讲道理。</p>
+                </div>
+              </div>
+              <div class="check-item">
+                <span class="check-mark">✓</span>
+                <div>
+                  <strong>车上补给</strong>
+                  <p>水、零食、充电线、启动电源、充气泵、手机支架都要备好。</p>
+                </div>
+              </div>
+              <div class="check-item">
+                <span class="check-mark">✓</span>
+                <div>
+                  <strong>离线地图和天气</strong>
+                  <p>提前下载离线地图，检查深圳、湛江、海口、三亚的五一天气。</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <footer class="footer">
+            <strong>祝你五一自驾顺利。</strong> 这份页面版攻略已经按长文阅读和移动端自适应做了整理，适合直接本地打开、发给同行人，或继续扩展成打印版与分享版。
+          </footer>
+        </main>
+      </div>
+    </div>
+    <script>
+      const navLinks = Array.from(document.querySelectorAll(".side-nav a"));
+      const sections = navLinks
+        .map((link) => document.querySelector(link.getAttribute("href")))
+        .filter(Boolean);
+
+      const updatePageState = () => {
+        const scrollTop = window.scrollY;
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = maxScroll > 0 ? (scrollTop / maxScroll) * 100 : 0;
+        document.documentElement.style.setProperty("--scroll-progress", `${progress}%`);
+
+        let currentSectionId = sections[0]?.id;
+        sections.forEach((section) => {
+          const top = section.getBoundingClientRect().top;
+          if (top <= 160) {
+            currentSectionId = section.id;
+          }
+        });
+
+        navLinks.forEach((link) => {
+          const isActive = link.getAttribute("href") === `#${currentSectionId}`;
+          link.classList.toggle("is-active", isActive);
+        });
+      };
+
+      updatePageState();
+      document.addEventListener("scroll", updatePageState, { passive: true });
+      window.addEventListener("resize", updatePageState);
+    </script>
+  </body>
+</html>
